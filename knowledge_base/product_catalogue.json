@@ -1,0 +1,530 @@
+[
+  {
+    "id": "product-exercise-notebook",
+    "record_type": "product",
+    "category": "Books",
+    "product_name": "Exercise Notebook",
+    "aliases": ["exercise book", "exercise books", "exercise notebook", "exercise notebooks", "school notebook", "school notebooks"],
+    "description": "Exercise notebooks with soft covers. The website describes cover choices, several sizes, page counts, paper GSM values, and ruling styles.",
+    "required_fields": ["size", "pages", "gsm", "cover_type", "ruling", "customisation"],
+    "verification_fields": ["customisation"],
+    "published_options": {
+      "size": ["Small: 19 x 15", "Crown: 24 x 18", "Long: 24 x 16.7", "31 x 19", "A4"],
+      "pages": ["72", "152", "172"],
+      "gsm": ["54", "58", "68"],
+      "cover_type": ["Soft cover in Duplex", "Art card", "Kraft board"],
+      "ruling": ["Single rule", "Double rule", "Four rule", "Square rule", "One-side rule", "White/unruled"]
+    },
+    "source_url": "https://bangstationery.in/exercise.html"
+  },
+  {
+    "id": "product-drawing-book",
+    "record_type": "product",
+    "category": "Books",
+    "product_name": "Drawing Book",
+    "aliases": ["drawing books", "drawing book", "kids drawing book"],
+    "description": "Children's drawing books with paper described for drawing use. The website lists plain and image types, an A4 size, page counts, GSM, and soft-cover board options.",
+    "required_fields": ["size", "pages", "gsm", "cover_type", "specifications"],
+    "verification_fields": [],
+    "published_options": {
+      "size": ["A4: 20 x 28"],
+      "pages": ["32", "40"],
+      "gsm": ["100"],
+      "cover_type": ["Soft cover in Duplex", "Art board", "Kraft board"],
+      "specifications": ["Plain", "With image"]
+    },
+    "source_url": "https://bangstationery.in/drawing-book.html"
+  },
+  {
+    "id": "product-scrap-book",
+    "record_type": "product",
+    "category": "Books",
+    "product_name": "Scrap Book",
+    "aliases": ["scrap books", "scrapbook", "scrapbooks"],
+    "description": "Scrap books described with a soft Duplex cover and one listed size and page count.",
+    "required_fields": ["size", "pages", "cover_type"],
+    "verification_fields": [],
+    "published_options": {
+      "size": ["A4: 21 x 28 cm"],
+      "pages": ["36"],
+      "cover_type": ["Soft cover in Duplex"]
+    },
+    "source_url": "https://bangstationery.in/scrap-books.html"
+  },
+  {
+    "id": "product-graph-book",
+    "record_type": "product",
+    "category": "Books",
+    "product_name": "Graph Book",
+    "aliases": ["graph books", "graph notebook", "graph notebooks"],
+    "description": "Graph books for laboratory, statistics, and chemistry class use, described with graph-printed writing paper, a Duplex cover, and centre stitching.",
+    "required_fields": ["size", "pages", "gsm", "cover_type", "ruling"],
+    "verification_fields": ["pages"],
+    "published_options": {
+      "size": ["A4: 21 x 28 cm"],
+      "gsm": ["68"],
+      "cover_type": ["Soft cover in Duplex"],
+      "ruling": ["1 mm graph", "2 mm graph"]
+    },
+    "source_url": "https://bangstationery.in/graph-book.html"
+  },
+  {
+    "id": "product-record-book",
+    "record_type": "product",
+    "category": "Books",
+    "product_name": "Record Book",
+    "aliases": ["record books", "lab book", "lab books"],
+    "description": "Bound-spine record books with hard or soft Duplex covers. The product page lists A4 size, GSM values, page counts, and graph-ruled or unruled pages.",
+    "required_fields": ["size", "pages", "gsm", "cover_type", "ruling"],
+    "verification_fields": [],
+    "published_options": {
+      "size": ["A4: 21 x 27"],
+      "pages": ["120", "160"],
+      "gsm": ["58", "68"],
+      "cover_type": ["Hard cover", "Soft cover in Duplex"],
+      "ruling": ["Graph ruled", "Unruled"]
+    },
+    "source_url": "https://bangstationery.in/recod.html"
+  },
+  {
+    "id": "product-customised-book",
+    "record_type": "product",
+    "category": "Books",
+    "product_name": "Customised Book",
+    "aliases": ["customized book", "customised books", "customized books", "custom book", "custom books"],
+    "description": "Customised books are listed on the Books category page. Its linked detail page does not provide a book-specific description; ask the customer for their requirements and flag technical choices for Yash Graphix to verify.",
+    "required_fields": ["size", "pages", "gsm", "cover_type", "ruling", "customisation"],
+    "verification_fields": ["size", "pages", "gsm", "cover_type", "ruling", "customisation"],
+    "published_options": {},
+    "source_url": "https://bangstationery.in/books.html"
+  },
+  {
+    "id": "product-refill-pad",
+    "record_type": "product",
+    "category": "Pads",
+    "product_name": "Refill Pad",
+    "aliases": ["refill pads", "refill paper pad", "refill notebook pad"],
+    "description": "A4 refill pads described for writing and note-taking, with pages suitable for both sides, four-hole filing, ruled or unruled paper, and pasted or loose-sheet forms.",
+    "required_fields": ["size", "pages", "gsm", "cover_type", "ruling", "specifications"],
+    "verification_fields": [],
+    "published_options": {
+      "size": ["A4"],
+      "pages": ["100", "200"],
+      "gsm": ["54", "58", "70"],
+      "cover_type": ["Soft Duplex cover at the bottom"],
+      "ruling": ["White/unruled", "Single rule"],
+      "specifications": ["Pasted pad", "Loose sheets", "Four-hole punch"]
+    },
+    "source_url": "https://bangstationery.in/refill.html"
+  },
+  {
+    "id": "product-scribbling-pad",
+    "record_type": "product",
+    "category": "Pads",
+    "product_name": "Scribbling Pad",
+    "aliases": ["scribbling pads", "scribble pad", "scribble pads", "scribbling notepad"],
+    "description": "Scribbling note pads for quick notes. The website says sizes can follow customer requirements and lists 60 GSM, white or single-rule paper, and hard-back/soft-front cover construction.",
+    "required_fields": ["size", "gsm", "cover_type", "ruling"],
+    "verification_fields": ["size"],
+    "published_options": {
+      "gsm": ["60"],
+      "cover_type": ["Hard cover on back", "Soft Duplex cover on front"],
+      "ruling": ["White/unruled", "Single rule"]
+    },
+    "source_url": "https://bangstationery.in/scribbling.html"
+  },
+  {
+    "id": "product-spiral-pad",
+    "record_type": "product",
+    "category": "Pads",
+    "product_name": "Spiral Pad",
+    "aliases": ["spiral pads", "wiro pad", "wiro pads", "spiral notebook", "spiral notebooks"],
+    "description": "Spiral pads described with paper and plastic cover options, several sizes, 70 GSM paper, and spiral or double-Wiro binding.",
+    "required_fields": ["size", "gsm", "cover_type", "ruling", "specifications"],
+    "verification_fields": [],
+    "published_options": {
+      "size": ["A4", "B5", "A5"],
+      "gsm": ["70"],
+      "cover_type": ["Soft Duplex cover", "Plastic cover"],
+      "ruling": ["White/unruled", "Square rule", "Single rule"],
+      "specifications": ["Double Wiro", "Spiral binding"]
+    },
+    "source_url": "https://bangstationery.in/spiral.html"
+  },
+  {
+    "id": "product-exam-answer-pad",
+    "record_type": "product",
+    "category": "Pads",
+    "product_name": "Exam Answer Pad",
+    "aliases": ["exam answer pads", "exam pad", "exam pads", "answer pad", "answer pads", "exam answer sheets"],
+    "description": "Exam answer sheets offered as pads or loose sheets. The website lists Kraft covers for pads, A4 and FS sizes, a GSM range, and white or single-rule pages.",
+    "required_fields": ["size", "gsm", "cover_type", "ruling", "specifications", "customisation"],
+    "verification_fields": ["customisation"],
+    "published_options": {
+      "size": ["A4: 21 x 29 cm", "FS: 21.5 x 33 cm"],
+      "gsm": ["47 to 70"],
+      "cover_type": ["Kraft cover for exam pads"],
+      "ruling": ["White/unruled", "Single rule"],
+      "specifications": ["Pad form", "Loose sheets"]
+    },
+    "source_url": "https://bangstationery.in/exam.html"
+  },
+  {
+    "id": "product-addon-roll",
+    "record_type": "product",
+    "category": "Computer Stationery",
+    "product_name": "Add-on Roll",
+    "aliases": ["addon rolls", "add on roll", "add-on rolls", "thermal rolls", "pos rolls", "cash register rolls"],
+    "description": "Thermal-paper and Maplitho-paper rolls described for cash registers, POS systems, and handheld devices. Thermal paper is described as heat-activated printing paper.",
+    "required_fields": ["size", "gsm", "paper_type", "printing_requirements"],
+    "verification_fields": ["printing_requirements"],
+    "published_options": {
+      "size": ["57 mm", "65 mm", "80 mm", "110 mm"],
+      "gsm": ["58 to 100"],
+      "paper_type": ["Thermal paper", "Maplitho paper"]
+    },
+    "source_url": "https://bangstationery.in/add-on-roll.html"
+  },
+  {
+    "id": "product-continuous-forms",
+    "record_type": "product",
+    "category": "Computer Stationery",
+    "product_name": "Continuous Forms",
+    "aliases": ["continuous form", "continuous forms", "computer forms", "computer stationery forms"],
+    "description": "Computer stationery for high-speed line printers, including blank, multipart, and pre-printed forms. The website lists uses such as invoices, delivery orders, bills, account-opening forms, pay slips, and letterheads.",
+    "required_fields": ["size", "gsm", "form_parts", "printing_requirements", "specifications"],
+    "verification_fields": ["form_parts", "printing_requirements"],
+    "published_options": {
+      "size": ["6 x 12", "8 x 12", "9 x 12", "10 x 12", "12 x 12", "15 x 12", "16 x 12", "18 x 12"],
+      "gsm": ["54", "58", "60", "68", "70", "80", "90", "100"],
+      "specifications": ["Invoices", "Delivery orders", "Material receipt notes", "Bills", "Restaurant bills", "Account-opening forms", "Pay slips", "Letterheads"]
+    },
+    "source_url": "https://bangstationery.in/continuous.html"
+  },
+  {
+    "id": "product-multipart-forms",
+    "record_type": "product",
+    "category": "Computer Stationery",
+    "product_name": "Multipart Forms",
+    "aliases": ["multipart form", "multipart forms", "multi-part forms", "carbonless computer forms"],
+    "description": "Multipart computer stationery described for business forms including invoices, delivery orders, bills, account-opening forms, pay slips, and letterheads.",
+    "required_fields": ["size", "gsm", "form_parts", "printing_requirements", "specifications"],
+    "verification_fields": ["printing_requirements", "specifications"],
+    "published_options": {
+      "size": ["6 x 12", "8 x 12", "9 x 12", "10 x 12", "12 x 12", "15 x 12", "16 x 12", "18 x 12"],
+      "gsm": ["54", "58", "60", "68", "70", "80", "90", "100"],
+      "form_parts": ["2 part", "3 part", "4 part", "5 part"]
+    },
+    "source_url": "https://bangstationery.in/multipart.html"
+  },
+  {
+    "id": "product-preprinted-forms",
+    "record_type": "product",
+    "category": "Computer Stationery",
+    "product_name": "Pre-printed Forms",
+    "aliases": ["preprinted", "pre-printed forms", "pre printed forms", "preprinted computer stationery"],
+    "description": "Pre-printed computer stationery described for high-speed line printers and business forms. The product page lists multicolour printing, form sizes, and GSM choices.",
+    "required_fields": ["size", "gsm", "printing_requirements", "specifications"],
+    "verification_fields": ["specifications"],
+    "published_options": {
+      "size": ["6 x 12", "8 x 12", "9 x 12", "10 x 12", "12 x 12", "15 x 12", "16 x 12", "18 x 12"],
+      "gsm": ["54", "58", "60", "68", "70", "80", "90", "100"],
+      "printing_requirements": ["Multicolour print"]
+    },
+    "source_url": "https://bangstationery.in/preprinted.html"
+  },
+  {
+    "id": "product-coated-art-paper",
+    "record_type": "product",
+    "category": "Paper",
+    "product_name": "Coated Art Paper",
+    "aliases": ["coated art papers", "art paper", "printing art paper", "wood free coated art paper"],
+    "description": "Wood-free coated art paper described for printed items such as calendars, posters, air tickets, magazines, reports, books, brochures, pamphlets, invitations, and visiting cards.",
+    "required_fields": ["size", "gsm", "specifications"],
+    "verification_fields": ["size", "gsm", "specifications"],
+    "published_options": {},
+    "source_url": "https://bangstationery.in/coated-art-paper.html"
+  },
+  {
+    "id": "product-colour-paper-board",
+    "record_type": "product",
+    "category": "Paper",
+    "product_name": "Colour Paper and Board",
+    "aliases": ["colour paper", "color paper", "colour board", "color board", "colour paper board"],
+    "description": "Colour paper and board listed for uses including scrap school books, bill books, and duplicate books.",
+    "required_fields": ["size", "gsm", "specifications"],
+    "verification_fields": ["size", "gsm", "specifications"],
+    "published_options": {},
+    "source_url": "https://bangstationery.in/colour-paper.html"
+  },
+  {
+    "id": "product-copier-paper",
+    "record_type": "product",
+    "category": "Paper",
+    "product_name": "Copier Paper",
+    "aliases": ["copier papers", "copy paper", "xerox paper", "printing paper for copier"],
+    "description": "Copier paper described for high-speed and high-volume copying, laser printers, office printing, and digital printing.",
+    "required_fields": ["size", "gsm", "specifications"],
+    "verification_fields": ["size", "gsm", "specifications"],
+    "published_options": {},
+    "source_url": "https://bangstationery.in/copier.html"
+  },
+  {
+    "id": "product-duplex-board",
+    "record_type": "product",
+    "category": "Paper",
+    "product_name": "Duplex Board",
+    "aliases": ["duplex paper", "duplex board paper", "duplex"],
+    "description": "Duplex board described as made from waste-paper pulp, with different thicknesses and coated options. Listed applications include book covers and several types of boxes and packaging.",
+    "required_fields": ["size", "gsm", "specifications"],
+    "verification_fields": ["size", "gsm", "specifications"],
+    "published_options": {},
+    "source_url": "https://bangstationery.in/duplex.html"
+  },
+  {
+    "id": "product-kraft-paper",
+    "record_type": "product",
+    "category": "Paper",
+    "product_name": "Kraft Paper",
+    "aliases": ["kraft papers", "kraft sheet", "kraft sheets", "kraft reel"],
+    "description": "Kraft paper described as available in reel or sheet form, with customer-requested sizes. The website lists packaging, bags, envelopes, interleaving, and box making as uses.",
+    "required_fields": ["size", "gsm", "specifications"],
+    "verification_fields": ["size", "gsm", "specifications"],
+    "published_options": {
+      "specifications": ["Reel form", "Sheet form"]
+    },
+    "source_url": "https://bangstationery.in/kraft.html"
+  },
+  {
+    "id": "product-maplitho-paper",
+    "record_type": "product",
+    "category": "Paper",
+    "product_name": "Maplitho Paper",
+    "aliases": ["map litho paper", "maplitho papers"],
+    "description": "Maplitho paper described as wood-free paper offered in various finishes and sizes. The website lists book inner pages, writing books, inserts, posters, and maps as uses.",
+    "required_fields": ["size", "gsm", "specifications"],
+    "verification_fields": ["size", "gsm", "specifications"],
+    "published_options": {},
+    "source_url": "https://bangstationery.in/maplitho.html"
+  },
+  {
+    "id": "product-writing-printing-paper",
+    "record_type": "product",
+    "category": "Paper",
+    "product_name": "Writing and Printing Paper",
+    "aliases": ["writing paper", "printing paper", "writing & printing paper"],
+    "description": "Writing and printing paper is listed on the website's Paper category page; a product-specific description and options were not found on the linked pages reviewed.",
+    "required_fields": ["size", "gsm", "paper_type", "specifications"],
+    "verification_fields": ["size", "gsm", "paper_type", "specifications"],
+    "published_options": {},
+    "source_url": "https://bangstationery.in/paper.html"
+  },
+  {
+    "id": "product-speciality-paper",
+    "record_type": "product",
+    "category": "Paper",
+    "product_name": "Speciality Paper",
+    "aliases": ["specialty paper", "speciality papers", "specialty papers"],
+    "description": "Speciality paper is listed on the website's Paper category page; no product-specific description or specification options were found on the linked pages reviewed.",
+    "required_fields": ["size", "gsm", "paper_type", "specifications"],
+    "verification_fields": ["size", "gsm", "paper_type", "specifications"],
+    "published_options": {},
+    "source_url": "https://bangstationery.in/paper.html"
+  },
+  {
+    "id": "product-answer-booklet",
+    "record_type": "product",
+    "category": "Printed Materials",
+    "product_name": "Answer Booklet",
+    "aliases": ["answer booklets", "answer booklet", "school answer booklet", "college answer booklet"],
+    "description": "Stitched answer booklets for school and college use. The website lists A4 size, a GSM range, and white or single-rule pages.",
+    "required_fields": ["size", "gsm", "ruling", "specifications", "customisation"],
+    "verification_fields": ["specifications", "customisation"],
+    "published_options": {
+      "size": ["A4: 21 x 29 cm"],
+      "gsm": ["47 to 70"],
+      "ruling": ["White/unruled", "Single rule"]
+    },
+    "source_url": "https://bangstationery.in/answer-booklet.html"
+  },
+  {
+    "id": "product-books-cover-paper",
+    "record_type": "product",
+    "category": "Printed Materials",
+    "product_name": "Book Cover Paper",
+    "aliases": ["book covers", "book cover", "books cover paper", "book cover page", "book cover pages"],
+    "description": "Paper and plastic book-cover products described with optional lamination or ready-made plastic covers. The website lists all sizes and several GSM options.",
+    "required_fields": ["size", "gsm", "paper_type", "specifications"],
+    "verification_fields": ["size"],
+    "published_options": {
+      "gsm": ["80", "90", "100"],
+      "paper_type": ["Art paper", "Ribbed Kraft paper", "Plastic"],
+      "specifications": ["Lamination", "Ready-made plastic covers"]
+    },
+    "source_url": "https://bangstationery.in/books-cover-paper.html"
+  },
+  {
+    "id": "product-brochure-pamphlet",
+    "record_type": "product",
+    "category": "Printed Materials",
+    "product_name": "Brochure or Pamphlet",
+    "aliases": ["brochures", "brochure", "pamphlets", "pamphlet", "brochures and pamphlets", "leaflets"],
+    "description": "Brochures and pamphlets described as customisable printed advertising materials. The website lists paper choices, finishes, all sizes, and a GSM range.",
+    "required_fields": ["size", "gsm", "paper_type", "printing_requirements", "specifications", "customisation"],
+    "verification_fields": ["size", "printing_requirements", "customisation"],
+    "published_options": {
+      "paper_type": ["Art paper and board", "Maplitho", "Sticker paper", "Other speciality paper"],
+      "specifications": ["Matt lamination", "Round corner", "Perfect bind", "UV coat"],
+      "gsm": ["54 to 300"],
+      "size": []
+    },
+    "source_url": "https://bangstationery.in/brochure.html"
+  },
+  {
+    "id": "product-printed-files-folders",
+    "record_type": "product",
+    "category": "Printed Materials",
+    "product_name": "Printed Files and Folders",
+    "aliases": ["printed files", "printed file", "printed folders", "file folders", "paper files", "plastic files"],
+    "description": "Custom-printed paper or plastic files and folders. The website lists A4 and FS sizes, GSM values, and finishes including lamination and filing systems.",
+    "required_fields": ["size", "gsm", "paper_type", "printing_requirements", "specifications", "customisation"],
+    "verification_fields": ["printing_requirements", "customisation"],
+    "published_options": {
+      "size": ["A4", "FS"],
+      "gsm": ["200 to 300"],
+      "paper_type": ["Paper", "Plastic"],
+      "specifications": ["Lamination", "Round corners", "Filing systems"]
+    },
+    "source_url": "https://bangstationery.in/printed-files.html"
+  },
+  {
+    "id": "product-report-card",
+    "record_type": "product",
+    "category": "Printed Materials",
+    "product_name": "Report Card",
+    "aliases": ["report cards", "school report card", "school report cards"],
+    "description": "School report cards described with four-colour printing, Art Board, A4/A5/B5 sizes, and a listed GSM range.",
+    "required_fields": ["size", "gsm", "printing_requirements", "customisation"],
+    "verification_fields": ["customisation"],
+    "published_options": {
+      "size": ["A4", "A5", "B5"],
+      "gsm": ["200 to 300"],
+      "paper_type": ["Art Board"],
+      "printing_requirements": ["Four-colour printing"]
+    },
+    "source_url": "https://bangstationery.in/report.html"
+  },
+  {
+    "id": "product-school-diary",
+    "record_type": "product",
+    "category": "Printed Materials",
+    "product_name": "School Diary",
+    "aliases": ["school diaries", "student diary", "student diaries"],
+    "description": "School diaries described as institution-customisable, with case-bound, soft-bound, or Wiro construction, A5/B5 sizes, and 70 GSM listed.",
+    "required_fields": ["size", "gsm", "cover_type", "customisation", "specifications"],
+    "verification_fields": ["customisation", "specifications"],
+    "published_options": {
+      "size": ["A5", "B5"],
+      "gsm": ["70"],
+      "cover_type": ["Case bound", "Soft bound", "Wiro"]
+    },
+    "source_url": "https://bangstationery.in/school-dairy.html"
+  },
+  {
+    "id": "product-textbook",
+    "record_type": "product",
+    "category": "Printed Materials",
+    "product_name": "Textbook",
+    "aliases": ["textbooks", "text book", "text books", "school textbook", "school textbooks"],
+    "description": "Textbooks described as made to the requirements of educational institutions, with soft-bound perfect binding or centre stitching, A5/B5 sizes, and listed GSM choices.",
+    "required_fields": ["size", "gsm", "cover_type", "specifications", "customisation"],
+    "verification_fields": ["customisation", "specifications"],
+    "published_options": {
+      "size": ["A5", "B5"],
+      "gsm": ["70", "80"],
+      "cover_type": ["Soft bound with perfect binding", "Centre stitched"]
+    },
+    "source_url": "https://bangstationery.in/text-book.html"
+  },
+  {
+    "id": "product-record-sheets-files",
+    "record_type": "product",
+    "category": "Printed Materials",
+    "product_name": "Record Sheets and Files",
+    "aliases": ["record sheets", "record files", "printed record sheets"],
+    "description": "Record sheets and files are listed on the website's Printed Materials category page; a product-specific description and options were not found on the linked pages reviewed.",
+    "required_fields": ["size", "paper_type", "gsm", "printing_requirements", "specifications"],
+    "verification_fields": ["size", "paper_type", "gsm", "printing_requirements", "specifications"],
+    "published_options": {},
+    "source_url": "https://bangstationery.in/printed-material.html"
+  },
+  {
+    "id": "product-corrugated-roll",
+    "record_type": "product",
+    "category": "Packaging",
+    "product_name": "Corrugated Roll",
+    "aliases": ["corrugated rolls", "corrugated wrapping roll", "corrugated wrapping rolls", "wrapping liner"],
+    "description": "Corrugated rolls and wrapping liners described as cushioning for protecting goods during transport. The website lists width and GSM ranges and fragile or industrial items as uses.",
+    "required_fields": ["size", "gsm", "specifications"],
+    "verification_fields": ["specifications"],
+    "published_options": {
+      "size": ["24 to 52 inches"],
+      "gsm": ["100 to 180"]
+    },
+    "source_url": "https://bangstationery.in/corrugated.html"
+  },
+  {
+    "id": "product-customised-box",
+    "record_type": "product",
+    "category": "Packaging",
+    "product_name": "Customised Box",
+    "aliases": ["customized box", "customised boxes", "customized boxes", "die cut box", "die-cut boxes", "fit to product box", "tray box", "pallet box"],
+    "description": "Die-cut customised packaging boxes described for made-to-fit product designs. The page lists fit-to-product, pallet, tray, Duplex, T-folder, fitment/partition, disc, and waterproof box styles.",
+    "required_fields": ["size", "specifications", "printing_requirements", "customisation"],
+    "verification_fields": ["size", "printing_requirements", "customisation"],
+    "published_options": {
+      "specifications": ["Fit-to-product", "Pallet", "Tray", "Duplex", "T-folder", "Fitments and partitions", "Corrugated discs", "Waterproof box"]
+    },
+    "source_url": "https://bangstationery.in/customised.html"
+  },
+  {
+    "id": "product-printed-kraft-paper",
+    "record_type": "product",
+    "category": "Packaging",
+    "product_name": "Printed Kraft Paper",
+    "aliases": ["printed kraft papers", "kraft reel printing", "printed kraft reel", "printed kraft sheet"],
+    "description": "Kraft paper printing described for automatic corrugation plants, with two-colour printing and reel or sheet conversion. The page mentions printing on 1500 mm reels.",
+    "required_fields": ["size", "gsm", "specifications", "printing_requirements", "customisation"],
+    "verification_fields": ["size", "gsm", "customisation"],
+    "published_options": {
+      "size": ["1500 mm reel mentioned"],
+      "specifications": ["Reel form", "Sheet form"],
+      "printing_requirements": ["Two-colour printing"]
+    },
+    "source_url": "https://bangstationery.in/printed-kraft.html"
+  },
+  {
+    "id": "product-rsc-corrugated-box",
+    "record_type": "product",
+    "category": "Packaging",
+    "product_name": "RSC Corrugated Box",
+    "aliases": ["rsc boxes", "rsc box", "regular slotted container", "regular slotted carton"],
+    "description": "Regular Slotted Container (RSC) corrugated boxes. The website describes RSC as a standardised box design; it does not list product-specific dimensions or board specifications.",
+    "required_fields": ["size", "specifications", "printing_requirements", "customisation"],
+    "verification_fields": ["size", "specifications", "printing_requirements", "customisation"],
+    "published_options": {},
+    "source_url": "https://bangstationery.in/Rsc-corrugated.html"
+  },
+  {
+    "id": "knowledge-company-overview",
+    "record_type": "knowledge",
+    "text": "Yash Graphix is described on its website as part of Bang Group, producing exercise notebooks and computer stationery since 2002, with headquarters in Rajahmundry, Andhra Pradesh, India.",
+    "source_url": "https://bangstationery.in/about-us.html"
+  },
+  {
+    "id": "knowledge-customisation",
+    "record_type": "knowledge",
+    "text": "The Yash Graphix website describes customer-selected product design, size, GSM, quantity and ruling, plus possible value additions such as UV coating, round corners and individual shrink packing. Confirm applicability and availability for each requested product with the Yash Graphix team.",
+    "source_url": "https://bangstationery.in/why.html"
+  }
+]

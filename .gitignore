@@ -1,0 +1,9 @@
+.env
+credentials/
+data/
+*.pickle
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.py[cod]
